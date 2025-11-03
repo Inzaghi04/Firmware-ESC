@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"control_esc\startup_stm32f103xb.o"
+"control_esc\main.o"
+"control_esc\stm32f1xx_it.o"
+"control_esc\stm32f1xx_hal_msp.o"
+"control_esc\stm32f1xx_hal_gpio_ex.o"
+"control_esc\stm32f1xx_hal_tim.o"
+"control_esc\stm32f1xx_hal_tim_ex.o"
+"control_esc\stm32f1xx_hal.o"
+"control_esc\stm32f1xx_hal_rcc.o"
+"control_esc\stm32f1xx_hal_rcc_ex.o"
+"control_esc\stm32f1xx_hal_gpio.o"
+"control_esc\stm32f1xx_hal_dma.o"
+"control_esc\stm32f1xx_hal_cortex.o"
+"control_esc\stm32f1xx_hal_pwr.o"
+"control_esc\stm32f1xx_hal_flash.o"
+"control_esc\stm32f1xx_hal_flash_ex.o"
+"control_esc\stm32f1xx_hal_exti.o"
+"control_esc\stm32f1xx_hal_uart.o"
+"control_esc\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "Control_ESC\Control_ESC.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Control_ESC.map" -o Control_ESC\Control_ESC.axf
